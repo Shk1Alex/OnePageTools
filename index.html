@@ -95,6 +95,36 @@
         </div>
 
         <div class="card">
+          <a
+            class="tool-link"
+            href="https://shk1alex.github.io/Regex-Mapping-Tool/"
+            data-url="https://shk1alex.github.io/Regex-Mapping-Tool/"
+          >
+            Regex Mapping Tool ↗
+          </a>
+          <p class="tool-desc">
+            Tool for building and analyzing regular expressions:<br />
+            Regex Builder - generate patterns<br />
+            Regex Analyzer - inspect syntax and pattern structure<br />
+            Test patterns against sample error messages
+          </p>
+          <div class="examples">
+            <a
+              href="#"
+              class="example-link"
+              data-image="images/regexMode1.png"
+              >Regex Builder Example</a
+            >
+            <a
+              href="#"
+              class="example-link"
+              data-image="images/regexMode2.png"
+              >Regex Analyzer Example</a
+            >
+          </div>
+        </div>
+
+        <div class="card">
           <a class="tool-link" href="bot-info.html" data-url="bot-info.html">
             Telegram Bot Overview ↗
           </a>
@@ -117,6 +147,7 @@
             >
           </div>
         </div>
+
         <div class="card">
           <a
             class="tool-link"
@@ -134,6 +165,7 @@
             Check iframe restrictions and response headers
           </p>
         </div>
+
         <div class="card">
           <a class="tool-link" href="#" data-action="custom-links">
             Custom Useful Links ↗
@@ -174,7 +206,9 @@
             id="modalFrame"
             title="Tool preview"
           ></iframe>
+
           <img class="modal-image" id="modalImage" alt="Example preview" />
+
           <div class="modal-custom" id="modalCustom">
             <div class="custom-links">
               <div class="custom-links-header">
@@ -191,11 +225,14 @@
                   <div class="label">Name</div>
                   <input class="input" id="linkName" type="text" />
                 </div>
+
                 <div class="field">
                   <div class="label">URL</div>
                   <input class="input" id="linkUrl" type="text" />
                 </div>
+
                 <div class="error" id="formError"></div>
+
                 <div class="form-actions">
                   <button class="btn" type="button" id="saveLinkBtn">
                     Save
